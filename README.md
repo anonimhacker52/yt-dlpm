@@ -16,7 +16,7 @@ Interactive multilingual media downloader based on yt-dlp and aria2.
 ## Installation
 
 ```bash
-git clone https://github.com/USERNAME/yt-dlpm.git
+git clone https://github.com/anonimhacker52/yt-dlpm.git
 cd yt-dlpm
 chmod +x yt-dlpm.sh
 ./yt-dlpm.sh
